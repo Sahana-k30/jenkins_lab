@@ -8,7 +8,7 @@ public class loginTest {
 	public void testValidLogin() {
 		Assert.assertEquals(
 			app.validate("admin","admin123"),
-			"Logic successful"
+			"Login successful"
 		);
 	}
 	
